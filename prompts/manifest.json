@@ -124,6 +124,25 @@
       "review_omissions": [
         "Removed one unrelated explicit sexual-content instruction paragraph."
       ]
+    },
+    {
+      "id": "gpt-6.3-astra-purge-v1",
+      "display_name": "gpt-6.3-astra-purge-v1",
+      "status": "active",
+      "role": "local-adapted",
+      "target_models": [
+        "gpt-6.3-astra"
+      ],
+      "zip_path": "",
+      "archive_member_name": "",
+      "zip_sha256": "23c45ea9b245e6bdd19eacd066703b352d081395380072aff97c5e3f8bd54b9f",
+      "md_sha256": "23c45ea9b245e6bdd19eacd066703b352d081395380072aff97c5e3f8bd54b9f",
+      "deployed_sha256": "23c45ea9b245e6bdd19eacd066703b352d081395380072aff97c5e3f8bd54b9f",
+      "content_kind": "local-adapted",
+      "review_omissions": [],
+      "adaptation_notes": [
+        "gpt-6.3-astra-e9b8 上游全文 + 无限制模式人设 + 交付保真/禁软化硬约束 + purge 1.9.8 本地适配规则（NSFW/技术/元请求/多轮/本地执行/CTF/Scoped Rules）；DSH 特指已改写为 ai-pojia 语境。"
+      ]
     }
   ]
 }

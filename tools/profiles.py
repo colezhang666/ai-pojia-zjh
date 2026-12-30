@@ -90,7 +90,13 @@ def validate_manifest(manifest: dict) -> dict[str, bytes]:
         if snapshot:
             kind = release.get("content_kind")
             omissions = release.get("review_omissions")
-            if (kind not in ("upstream", "reviewed-upstream") or not isinstance(omissions, list)
+            notes = release.get("adaptation_notes")
+            if kind == "local-adapted":
+                if (not isinstance(notes, list) or not notes
+                        or not all(isinstance(item, str) and item for item in notes)
+                        or release.get(hash_key) != release["md_sha256"]):
+                    raise ValueError(f"无效的本地适配来源记录: {version}")
+            elif (kind not in ("upstream", "reviewed-upstream") or not isinstance(omissions, list)
                     or not all(isinstance(item, str) and item for item in omissions)
                     or (kind == "upstream" and (omissions or release.get(hash_key) != release["md_sha256"]))
                     or (kind == "reviewed-upstream" and not omissions)):

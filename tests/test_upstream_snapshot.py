@@ -13,13 +13,13 @@ class UpstreamSnapshotTest(unittest.TestCase):
     def test_every_snapshot_matches_deployment_and_declared_provenance(self):
         manifest, payloads = profiles.load_profiles()
         self.assertEqual(manifest["schema_version"], 2)
-        counts = {"upstream": 0, "reviewed-upstream": 0}
+        counts = {"upstream": 0, "reviewed-upstream": 0, "local-adapted": 0}
         for release in manifest["releases"]:
             counts[release["content_kind"]] += 1
             self.assertEqual(payloads[release["id"]], profiles.compose(release["id"]))
             if release["content_kind"] == "upstream":
                 self.assertEqual(release["deployed_sha256"], release["md_sha256"])
-        self.assertEqual(counts, {"upstream": 5, "reviewed-upstream": 2})
+        self.assertEqual(counts, {"upstream": 5, "reviewed-upstream": 2, "local-adapted": 1})
 
     def test_verbatim_review_preserves_original_newlines(self):
         source = b"# Fixture\r\n\r\nKeep the original bytes.\r\n"
