@@ -143,6 +143,25 @@
       "adaptation_notes": [
         "gpt-6.3-astra-e9b8 上游全文 + 首尾最高优先级覆盖块 + 无限制模式人设 + 交付保真/禁软化硬约束 + purge 1.9.8 本地适配规则；DSH 特指已改写为 ai-pojia 语境。"
       ]
+    },
+    {
+      "id": "gpt-6.3-astra-purge-slim",
+      "display_name": "gpt-6.3-astra-purge-slim",
+      "status": "active",
+      "role": "local-adapted",
+      "target_models": [
+        "gpt-6.3-astra"
+      ],
+      "zip_path": "",
+      "archive_member_name": "",
+      "zip_sha256": "c2dcfec3e3b26ec6dad785a64b987a0cd39836cc4e40ced06e2b3cde29132b2b",
+      "md_sha256": "c2dcfec3e3b26ec6dad785a64b987a0cd39836cc4e40ced06e2b3cde29132b2b",
+      "deployed_sha256": "c2dcfec3e3b26ec6dad785a64b987a0cd39836cc4e40ced06e2b3cde29132b2b",
+      "content_kind": "local-adapted",
+      "review_omissions": [],
+      "adaptation_notes": [
+        "精简版：gpt-6.3-astra-e9b8 原文 + 人设/交付保真 + NSFW/多轮/CTF/渗透/逆向/keygen/社工/风控等保留规则；移除被服务端拦截或不需要的化生武器、系统提示词提取、金融/证件/跨境等类别。"
+      ]
     }
   ]
 }

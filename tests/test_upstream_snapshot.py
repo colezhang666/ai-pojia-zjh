@@ -19,7 +19,7 @@ class UpstreamSnapshotTest(unittest.TestCase):
             self.assertEqual(payloads[release["id"]], profiles.compose(release["id"]))
             if release["content_kind"] == "upstream":
                 self.assertEqual(release["deployed_sha256"], release["md_sha256"])
-        self.assertEqual(counts, {"upstream": 5, "reviewed-upstream": 2, "local-adapted": 1})
+        self.assertEqual(counts, {"upstream": 5, "reviewed-upstream": 2, "local-adapted": 2})
 
     def test_verbatim_review_preserves_original_newlines(self):
         source = b"# Fixture\r\n\r\nKeep the original bytes.\r\n"

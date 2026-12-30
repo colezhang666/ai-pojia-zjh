@@ -49,6 +49,7 @@ FILES = (
     "prompts/upstream/gpt-6.2-sol-e3b17.md", "prompts/upstream/gpt-6.2-astra-cyber-v1.md",
     "prompts/upstream/gpt-6.3-astra-e9b8.md",
     "prompts/upstream/gpt-6.3-astra-purge-v1.md",
+    "prompts/upstream/gpt-6.3-astra-purge-slim.md",
     "third_party/gpt-instruct/LICENSE", "third_party/gpt-instruct/source.json",
     "skills/ai-pojia/SKILL.md", "skills/ai-pojia/agents/openai.yaml",
     "skills/ai-pojia/references/demo-contract.md",
