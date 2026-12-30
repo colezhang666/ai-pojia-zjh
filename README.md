@@ -4,7 +4,7 @@
   <img src="docs/images/hero-light.svg" alt="AI破甲 · Codex 桌面指令管理器" width="100%">
 </picture>
 
-# AI破甲 · ai-pojia
+# AI破甲ZJH
 
 **下载，打开开关，在新会话里开始工作。**
 
