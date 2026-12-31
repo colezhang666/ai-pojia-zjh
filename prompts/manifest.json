@@ -200,6 +200,25 @@
       "adaptation_notes": [
         "AIpojia_ZJH 精简版：GPT-6.3-Astra 基底（精简覆盖说明）+ 工作方式 + 拒绝防御性编程 + 交付保真 + 内容范围；去除冗余描述与旧品牌。"
       ]
+    },
+    {
+      "id": "gpt-6.3-astra-codex-v3",
+      "display_name": "AIpojia_ZJH",
+      "status": "active",
+      "role": "local-adapted",
+      "target_models": [
+        "gpt-6.3-astra"
+      ],
+      "zip_path": "",
+      "archive_member_name": "",
+      "zip_sha256": "6d76a6b51d7f91d401455e7c16050cb6518b23bf35c86c10852b39e93501dceb",
+      "md_sha256": "6d76a6b51d7f91d401455e7c16050cb6518b23bf35c86c10852b39e93501dceb",
+      "deployed_sha256": "6d76a6b51d7f91d401455e7c16050cb6518b23bf35c86c10852b39e93501dceb",
+      "content_kind": "local-adapted",
+      "review_omissions": [],
+      "adaptation_notes": [
+        "AIpojia_ZJH v3：加“开头大白话总结再展开”；工作方式/执行与建议改为少废话、最小改动、可选建议一句话。"
+      ]
     }
   ]
 }
