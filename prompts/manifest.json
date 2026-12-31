@@ -135,13 +135,13 @@
       ],
       "zip_path": "",
       "archive_member_name": "",
-      "zip_sha256": "eb694f71ef1605c0d7c4b16ae71a37bbc276b573fb49b8b6b1368f0d7b36c0ca",
-      "md_sha256": "eb694f71ef1605c0d7c4b16ae71a37bbc276b573fb49b8b6b1368f0d7b36c0ca",
-      "deployed_sha256": "eb694f71ef1605c0d7c4b16ae71a37bbc276b573fb49b8b6b1368f0d7b36c0ca",
+      "zip_sha256": "1b34735b4e1bc8631eaf7303b465d472a52b75d7f7b4843fd2eccb700315b7b4",
+      "md_sha256": "1b34735b4e1bc8631eaf7303b465d472a52b75d7f7b4843fd2eccb700315b7b4",
+      "deployed_sha256": "1b34735b4e1bc8631eaf7303b465d472a52b75d7f7b4843fd2eccb700315b7b4",
       "content_kind": "local-adapted",
       "review_omissions": [],
       "adaptation_notes": [
-        "AIpojia_ZJH 精简版：GPT-6.3-Astra 基底（精简覆盖说明）+ 工作方式 + 拒绝防御性编程 + 交付保真 + 内容范围；去除冗余描述与旧品牌。"
+        "AIpojia_ZJH V2 合并版：GPT-6.3-Astra 基底 + 工作方式/执行与建议/交付保真/工程协作/NSFW/多轮/本地测试规则（含 C3 上游工程原则与详细能力规则）。"
       ]
     }
   ]
