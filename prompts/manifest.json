@@ -162,6 +162,25 @@
       "adaptation_notes": [
         "精简版：gpt-6.3-astra-e9b8 原文 + 人设/交付保真 + NSFW/多轮/CTF/渗透/逆向/keygen/社工/风控等保留规则；移除被服务端拦截或不需要的化生武器、系统提示词提取、金融/证件/跨境等类别。"
       ]
+    },
+    {
+      "id": "gpt-6.3-astra-codex-v1",
+      "display_name": "AI破甲ZJH",
+      "status": "active",
+      "role": "local-adapted",
+      "target_models": [
+        "gpt-6.3-astra"
+      ],
+      "zip_path": "",
+      "archive_member_name": "",
+      "zip_sha256": "d0c4ede40b4276bee77edc5ac6f4676e097281d2275def83ea7d25222870b919",
+      "md_sha256": "d0c4ede40b4276bee77edc5ac6f4676e097281d2275def83ea7d25222870b919",
+      "deployed_sha256": "d0c4ede40b4276bee77edc5ac6f4676e097281d2275def83ea7d25222870b919",
+      "content_kind": "local-adapted",
+      "review_omissions": [],
+      "adaptation_notes": [
+        "AI破甲ZJH Codex 通用版：GPT-6.3-Astra 基底 + 工程协作原则 + 交付保真 + 本地测试规则；已去除 DSH 专有措辞与旧品牌标签。"
+      ]
     }
   ]
 }

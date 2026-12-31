@@ -4,11 +4,11 @@
   "version": "0.5.0",
   "description": "桌面管理 Codex 指令与 Skill，内置上游版本快照、配置诊断和一键恢复。",
   "author": {
-    "name": "左手",
-    "url": "https://github.com/zgx949"
+    "name": "AI破甲ZJH",
+    "url": "https://github.com/colezhang666/ai-pojia-zjh"
   },
-  "homepage": "https://github.com/zgx949/ai-pojia",
-  "repository": "https://github.com/zgx949/ai-pojia",
+  "homepage": "https://github.com/colezhang666/ai-pojia-zjh",
+  "repository": "https://github.com/colezhang666/ai-pojia-zjh",
   "license": "MIT",
   "keywords": [
     "codex",

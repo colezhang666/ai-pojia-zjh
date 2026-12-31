@@ -1,7 +1,7 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.svg">
-  <img src="docs/images/hero-light.svg" alt="AI破甲 · Codex 桌面指令管理器" width="100%">
+  <img src="docs/images/hero-light.svg" alt="AI破甲ZJH · Codex 桌面指令管理器" width="100%">
 </picture>
 
 # AI破甲ZJH

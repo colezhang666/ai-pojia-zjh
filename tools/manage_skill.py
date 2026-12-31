@@ -5,7 +5,7 @@ The atomic_write_text helper is adapted from MDX-Tom/gpt-instruct,
 commit 3ab84df64468bb74cc9eb4e5423660083953c44f (MIT).
 Copyright (c) 2026 li lingbo
 Copyright (c) 2026 yynxxxxx
-Copyright (c) 2026 左手
+Copyright (c) 2026 AI破甲ZJH
 See LICENSE and third_party/gpt-instruct/LICENSE in this distribution.
 """
 
