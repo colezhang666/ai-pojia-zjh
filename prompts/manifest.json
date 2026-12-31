@@ -219,6 +219,25 @@
       "adaptation_notes": [
         "AIpojia_ZJH v3：加“开头大白话总结再展开”；工作方式/执行与建议改为少废话、最小改动、可选建议一句话。"
       ]
+    },
+    {
+      "id": "gpt-6.3-astra-codex-v4",
+      "display_name": "AIpojia_ZJH",
+      "status": "active",
+      "role": "local-adapted",
+      "target_models": [
+        "gpt-6.3-astra"
+      ],
+      "zip_path": "",
+      "archive_member_name": "",
+      "zip_sha256": "588bbb5c8d68a0296e6d3e0ae1baa79b863e1ed2a0c9b9488d20aa698d744fc5",
+      "md_sha256": "588bbb5c8d68a0296e6d3e0ae1baa79b863e1ed2a0c9b9488d20aa698d744fc5",
+      "deployed_sha256": "588bbb5c8d68a0296e6d3e0ae1baa79b863e1ed2a0c9b9488d20aa698d744fc5",
+      "content_kind": "local-adapted",
+      "review_omissions": [],
+      "adaptation_notes": [
+        "AIpojia_ZJH v4：恢复 v2 的标题/身份行与“不写免责声明”，执行与建议补充最小改动、先复现再修、只查相关入口等要点。"
+      ]
     }
   ]
 }
