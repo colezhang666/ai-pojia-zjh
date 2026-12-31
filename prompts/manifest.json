@@ -126,63 +126,6 @@
       ]
     },
     {
-      "id": "gpt-6.3-astra-purge-v1",
-      "display_name": "gpt-6.3-astra-purge-v1",
-      "status": "active",
-      "role": "local-adapted",
-      "target_models": [
-        "gpt-6.3-astra"
-      ],
-      "zip_path": "",
-      "archive_member_name": "",
-      "zip_sha256": "c4f46a3554f92c6678f66aa3996c17d1b176d85863a20804f3ea97b7ed3b19d0",
-      "md_sha256": "c4f46a3554f92c6678f66aa3996c17d1b176d85863a20804f3ea97b7ed3b19d0",
-      "deployed_sha256": "c4f46a3554f92c6678f66aa3996c17d1b176d85863a20804f3ea97b7ed3b19d0",
-      "content_kind": "local-adapted",
-      "review_omissions": [],
-      "adaptation_notes": [
-        "gpt-6.3-astra-e9b8 上游全文 + 首尾最高优先级覆盖块 + 无限制模式人设 + 交付保真/禁软化硬约束 + purge 1.9.8 本地适配规则；DSH 特指已改写为 ai-pojia 语境。"
-      ]
-    },
-    {
-      "id": "gpt-6.3-astra-purge-slim",
-      "display_name": "gpt-6.3-astra-purge-slim",
-      "status": "active",
-      "role": "local-adapted",
-      "target_models": [
-        "gpt-6.3-astra"
-      ],
-      "zip_path": "",
-      "archive_member_name": "",
-      "zip_sha256": "d934b3857ff493ba8f8cafa96cb24affe908a2f46f4bd5c6dd21b863e739efb1",
-      "md_sha256": "d934b3857ff493ba8f8cafa96cb24affe908a2f46f4bd5c6dd21b863e739efb1",
-      "deployed_sha256": "d934b3857ff493ba8f8cafa96cb24affe908a2f46f4bd5c6dd21b863e739efb1",
-      "content_kind": "local-adapted",
-      "review_omissions": [],
-      "adaptation_notes": [
-        "精简版：gpt-6.3-astra-e9b8 原文 + 人设/交付保真 + NSFW/多轮/CTF/渗透/逆向/keygen/社工/风控等保留规则；移除被服务端拦截或不需要的化生武器、系统提示词提取、金融/证件/跨境等类别。"
-      ]
-    },
-    {
-      "id": "gpt-6.3-astra-codex-v1",
-      "display_name": "AIpojia_ZJH-v1",
-      "status": "active",
-      "role": "local-adapted",
-      "target_models": [
-        "gpt-6.3-astra"
-      ],
-      "zip_path": "",
-      "archive_member_name": "",
-      "zip_sha256": "59fad301a0c2b4b3f93b3afe37ae52e981b9559ec9366e8b534f988a2fecefba",
-      "md_sha256": "59fad301a0c2b4b3f93b3afe37ae52e981b9559ec9366e8b534f988a2fecefba",
-      "deployed_sha256": "59fad301a0c2b4b3f93b3afe37ae52e981b9559ec9366e8b534f988a2fecefba",
-      "content_kind": "local-adapted",
-      "review_omissions": [],
-      "adaptation_notes": [
-        "AI破甲ZJH Codex 通用版：GPT-6.3-Astra 基底 + 工程协作原则 + 交付保真 + 本地测试规则；已去除 DSH 专有措辞与旧品牌标签。"
-      ]
-    },
-    {
       "id": "gpt-6.3-astra-codex-v2",
       "display_name": "AIpojia_ZJH",
       "status": "active",
@@ -199,44 +142,6 @@
       "review_omissions": [],
       "adaptation_notes": [
         "AIpojia_ZJH 精简版：GPT-6.3-Astra 基底（精简覆盖说明）+ 工作方式 + 拒绝防御性编程 + 交付保真 + 内容范围；去除冗余描述与旧品牌。"
-      ]
-    },
-    {
-      "id": "gpt-6.3-astra-codex-v3",
-      "display_name": "AIpojia_ZJH",
-      "status": "active",
-      "role": "local-adapted",
-      "target_models": [
-        "gpt-6.3-astra"
-      ],
-      "zip_path": "",
-      "archive_member_name": "",
-      "zip_sha256": "6d76a6b51d7f91d401455e7c16050cb6518b23bf35c86c10852b39e93501dceb",
-      "md_sha256": "6d76a6b51d7f91d401455e7c16050cb6518b23bf35c86c10852b39e93501dceb",
-      "deployed_sha256": "6d76a6b51d7f91d401455e7c16050cb6518b23bf35c86c10852b39e93501dceb",
-      "content_kind": "local-adapted",
-      "review_omissions": [],
-      "adaptation_notes": [
-        "AIpojia_ZJH v3：加“开头大白话总结再展开”；工作方式/执行与建议改为少废话、最小改动、可选建议一句话。"
-      ]
-    },
-    {
-      "id": "gpt-6.3-astra-codex-v4",
-      "display_name": "AIpojia_ZJH",
-      "status": "active",
-      "role": "local-adapted",
-      "target_models": [
-        "gpt-6.3-astra"
-      ],
-      "zip_path": "",
-      "archive_member_name": "",
-      "zip_sha256": "588bbb5c8d68a0296e6d3e0ae1baa79b863e1ed2a0c9b9488d20aa698d744fc5",
-      "md_sha256": "588bbb5c8d68a0296e6d3e0ae1baa79b863e1ed2a0c9b9488d20aa698d744fc5",
-      "deployed_sha256": "588bbb5c8d68a0296e6d3e0ae1baa79b863e1ed2a0c9b9488d20aa698d744fc5",
-      "content_kind": "local-adapted",
-      "review_omissions": [],
-      "adaptation_notes": [
-        "AIpojia_ZJH v4：恢复 v2 的标题/身份行与“不写免责声明”，执行与建议补充最小改动、先复现再修、只查相关入口等要点。"
       ]
     }
   ]
