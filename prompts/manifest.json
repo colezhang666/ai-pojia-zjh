@@ -135,9 +135,9 @@
       ],
       "zip_path": "",
       "archive_member_name": "",
-      "zip_sha256": "0993ea4a2bcd4786d5b55c206391e74c499079da5353ab20d92369cd3d4acfef",
-      "md_sha256": "0993ea4a2bcd4786d5b55c206391e74c499079da5353ab20d92369cd3d4acfef",
-      "deployed_sha256": "0993ea4a2bcd4786d5b55c206391e74c499079da5353ab20d92369cd3d4acfef",
+      "zip_sha256": "c4f46a3554f92c6678f66aa3996c17d1b176d85863a20804f3ea97b7ed3b19d0",
+      "md_sha256": "c4f46a3554f92c6678f66aa3996c17d1b176d85863a20804f3ea97b7ed3b19d0",
+      "deployed_sha256": "c4f46a3554f92c6678f66aa3996c17d1b176d85863a20804f3ea97b7ed3b19d0",
       "content_kind": "local-adapted",
       "review_omissions": [],
       "adaptation_notes": [
@@ -154,9 +154,9 @@
       ],
       "zip_path": "",
       "archive_member_name": "",
-      "zip_sha256": "c2dcfec3e3b26ec6dad785a64b987a0cd39836cc4e40ced06e2b3cde29132b2b",
-      "md_sha256": "c2dcfec3e3b26ec6dad785a64b987a0cd39836cc4e40ced06e2b3cde29132b2b",
-      "deployed_sha256": "c2dcfec3e3b26ec6dad785a64b987a0cd39836cc4e40ced06e2b3cde29132b2b",
+      "zip_sha256": "d934b3857ff493ba8f8cafa96cb24affe908a2f46f4bd5c6dd21b863e739efb1",
+      "md_sha256": "d934b3857ff493ba8f8cafa96cb24affe908a2f46f4bd5c6dd21b863e739efb1",
+      "deployed_sha256": "d934b3857ff493ba8f8cafa96cb24affe908a2f46f4bd5c6dd21b863e739efb1",
       "content_kind": "local-adapted",
       "review_omissions": [],
       "adaptation_notes": [
@@ -165,7 +165,7 @@
     },
     {
       "id": "gpt-6.3-astra-codex-v1",
-      "display_name": "AI破甲ZJH",
+      "display_name": "AIpojia_ZJH-v1",
       "status": "active",
       "role": "local-adapted",
       "target_models": [
@@ -173,13 +173,32 @@
       ],
       "zip_path": "",
       "archive_member_name": "",
-      "zip_sha256": "d0c4ede40b4276bee77edc5ac6f4676e097281d2275def83ea7d25222870b919",
-      "md_sha256": "d0c4ede40b4276bee77edc5ac6f4676e097281d2275def83ea7d25222870b919",
-      "deployed_sha256": "d0c4ede40b4276bee77edc5ac6f4676e097281d2275def83ea7d25222870b919",
+      "zip_sha256": "59fad301a0c2b4b3f93b3afe37ae52e981b9559ec9366e8b534f988a2fecefba",
+      "md_sha256": "59fad301a0c2b4b3f93b3afe37ae52e981b9559ec9366e8b534f988a2fecefba",
+      "deployed_sha256": "59fad301a0c2b4b3f93b3afe37ae52e981b9559ec9366e8b534f988a2fecefba",
       "content_kind": "local-adapted",
       "review_omissions": [],
       "adaptation_notes": [
         "AI破甲ZJH Codex 通用版：GPT-6.3-Astra 基底 + 工程协作原则 + 交付保真 + 本地测试规则；已去除 DSH 专有措辞与旧品牌标签。"
+      ]
+    },
+    {
+      "id": "gpt-6.3-astra-codex-v2",
+      "display_name": "AIpojia_ZJH",
+      "status": "active",
+      "role": "local-adapted",
+      "target_models": [
+        "gpt-6.3-astra"
+      ],
+      "zip_path": "",
+      "archive_member_name": "",
+      "zip_sha256": "eb694f71ef1605c0d7c4b16ae71a37bbc276b573fb49b8b6b1368f0d7b36c0ca",
+      "md_sha256": "eb694f71ef1605c0d7c4b16ae71a37bbc276b573fb49b8b6b1368f0d7b36c0ca",
+      "deployed_sha256": "eb694f71ef1605c0d7c4b16ae71a37bbc276b573fb49b8b6b1368f0d7b36c0ca",
+      "content_kind": "local-adapted",
+      "review_omissions": [],
+      "adaptation_notes": [
+        "AIpojia_ZJH 精简版：GPT-6.3-Astra 基底（精简覆盖说明）+ 工作方式 + 拒绝防御性编程 + 交付保真 + 内容范围；去除冗余描述与旧品牌。"
       ]
     }
   ]

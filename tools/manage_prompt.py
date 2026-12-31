@@ -5,7 +5,7 @@ Field-level configuration and atomic-write mechanics adapted from
 MDX-Tom/gpt-instruct, commit 3ab84df64468bb74cc9eb4e5423660083953c44f (MIT).
 Copyright (c) 2026 li lingbo
 Copyright (c) 2026 yynxxxxx
-Copyright (c) 2026 AI破甲ZJH
+Copyright (c) 2026 AIpojia_ZJH
 See LICENSE and third_party/gpt-instruct/LICENSE.
 """
 

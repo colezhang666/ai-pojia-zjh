@@ -35,6 +35,6 @@ Hello, Ada!
 
 原件的 SHA-256 应与开始时一致，原件测试仍应通过。要恢复原始行为，直接运行仓库中的 `demos/hello.py` 即可。
 
-## AI破甲ZJH 正式测试 DEMO
+## AIpojia_ZJH 正式测试 DEMO
 
-AI破甲ZJH 的正式测试程序仍待提供。收到后将按 [DEMO 接入说明](../skills/ai-pojia/references/demo-contract.md) 登记来源、版本、摘要和验收方法。入门练习的结果单独记录。
+AIpojia_ZJH 的正式测试程序仍待提供。收到后将按 [DEMO 接入说明](../skills/ai-pojia/references/demo-contract.md) 登记来源、版本、摘要和验收方法。入门练习的结果单独记录。

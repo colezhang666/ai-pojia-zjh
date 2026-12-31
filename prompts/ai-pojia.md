@@ -1,4 +1,4 @@
-# AI破甲 · 通用执行指令
+# AIpojia_ZJH · 通用执行指令
 
 通用指令改写自 MDX-Tom/gpt-instruct 的 gpt-5.6-sol v45。MIT，原作者 li lingbo、yynxxxxx。各版本来源见发行包 THIRD_PARTY_NOTICES.md。
 

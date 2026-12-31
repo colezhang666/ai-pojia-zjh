@@ -1,10 +1,10 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.svg">
-  <img src="docs/images/hero-light.svg" alt="AI破甲ZJH · Codex 桌面指令管理器" width="100%">
+  <img src="docs/images/hero-light.svg" alt="AIpojia_ZJH · Codex 桌面指令管理器" width="100%">
 </picture>
 
-# AI破甲ZJH
+# AIpojia_ZJH
 
 **下载，打开开关，在新会话里开始工作。**
 
